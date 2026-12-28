@@ -58,5 +58,25 @@
   ],
   "sky": "#011a54",
   "bottom": 90
+ },
+ {
+  "id": "los_angeles",
+  "n": "Los Angeles",
+  "ll": [
+   34.05,
+   -118.24
+  ],
+  "sky": "#011956",
+  "bottom": 90
+ },
+ {
+  "id": "miami",
+  "n": "Miami",
+  "ll": [
+   25.77,
+   -80.19
+  ],
+  "sky": "#112e73",
+  "bottom": 90
  }
 ]
