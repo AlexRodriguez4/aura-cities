@@ -88,5 +88,35 @@
   ],
   "sky": "#011e60",
   "bottom": 90
+ },
+ {
+  "id": "buenos_aires",
+  "n": "Buenos Aires",
+  "ll": [
+   -34.61,
+   -58.38
+  ],
+  "sky": "#0c276f",
+  "bottom": 90
+ },
+ {
+  "id": "mexico_city",
+  "n": "Mexico City",
+  "ll": [
+   19.43,
+   -99.13
+  ],
+  "sky": "#0c2770",
+  "bottom": 90
+ },
+ {
+  "id": "santiago",
+  "n": "Santiago",
+  "ll": [
+   -33.46,
+   -70.65
+  ],
+  "sky": "#0d2768",
+  "bottom": 90
  }
 ]
