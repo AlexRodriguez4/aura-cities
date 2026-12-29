@@ -1,4 +1,4 @@
-# Aura: turns <city>_v + <city>_h pictures into app files and updates cities.json
+# Aura: one vertical <city>_v picture is enough; <city>_h (horizontal) is optional
 import cv2,numpy as np,json,os,glob,shutil,urllib.request,urllib.parse
 def find(city,s):
     for f in glob.glob('*'):
@@ -36,18 +36,33 @@ def widgets(h,P):
     h=crop(h,16/9)
     for n,size,cy in(('s',(400,400),.5),('m',(720,376),.5),('l',(640,640),.5),('w',(720,170),.45),('t',(400,190),.45)):
         cv2.imwrite(P+n+'.jpg',cv2.resize(crop(h,size[0]/size[1],cy),size),[1,88])
+def widgets_v(a,P):
+    a=crop(a,9/16)
+    for n,size,cy in(('s',(400,400),.48),('m',(720,376),.48),('l',(640,640),.5),('t',(400,190),.48)):
+        cv2.imwrite(P+n+'.jpg',cv2.resize(crop(a,size[0]/size[1],cy),size),[1,88])
+    H=a.shape[0];band=a[int(H*.25):int(H*.68)];w=int(band.shape[1]*170/band.shape[0])
+    c=cv2.resize(band,(w,170),interpolation=3).astype(np.float32)
+    base=cv2.GaussianBlur(cv2.resize(c,(720,170)),(0,0),16)*.8
+    al=np.ones((170,w,1));al[:,:80]=np.linspace(0,1,80)[None,:,None]
+    base[:,720-w:]=c*al+base[:,720-w:]*(1-al)
+    cv2.imwrite(P+'w.jpg',base.astype(np.uint8),[1,88])
+def tall(f):
+    i=cv2.imread(f);return i.shape[0]>i.shape[1]
 L=json.load(open('cities.json',encoding='utf-8'))
-names={os.path.splitext(f)[0].lower()[:-2] for f in glob.glob('*') if os.path.splitext(f)[0].lower().endswith('_v')}
+names={os.path.splitext(f)[0].lower()[:-2] for f in glob.glob('*') if os.path.splitext(f)[0].lower().endswith(('_v','_h'))}
 for city in sorted(names):
     v,h=find(city,'v'),find(city,'h')
-    if not v or not h:print(city,': need both _v and _h');continue
+    if not v and h and tall(h):v,h=h,None
+    if not v:print(city,': need a vertical picture');continue
     name=city.replace('_',' ').title()
     g=json.load(urllib.request.urlopen('https://geocoding-api.open-meteo.com/v1/search?count=1&name='+urllib.parse.quote(name))).get('results')
     if not g:print(city,': city not found, check the spelling');continue
-    sky=layers(cv2.imread(v),city+'_');widgets(cv2.imread(h),city+'_')
+    sky=layers(cv2.imread(v),city+'_')
+    if h:widgets(cv2.imread(h),city+'_')
+    else:widgets_v(cv2.imread(v),city+'_')
     old=[x for x in L if x['id']==city]
     L=[x for x in L if x['id']!=city]+[dict(id=city,n=old[0]['n'] if old else name,ll=[round(g[0]['latitude'],2),round(g[0]['longitude'],2)],sky=sky,bottom=90)]
     os.makedirs('sources',exist_ok=True)
-    for f in(v,h):shutil.move(f,'sources/'+f)
+    for f in filter(None,(v,h)):shutil.move(f,'sources/'+f)
     print('added',name,g[0].get('country'))
 json.dump(L,open('cities.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
