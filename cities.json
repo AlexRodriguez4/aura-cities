@@ -118,5 +118,55 @@
   ],
   "sky": "#0d2768",
   "bottom": 90
+ },
+ {
+  "id": "barcelona",
+  "n": "Barcelona",
+  "ll": [
+   41.39,
+   2.16
+  ],
+  "sky": "#0c2361",
+  "bottom": 90
+ },
+ {
+  "id": "bogota",
+  "n": "Bogota",
+  "ll": [
+   4.61,
+   -74.08
+  ],
+  "sky": "#081e54",
+  "bottom": 90
+ },
+ {
+  "id": "cairo",
+  "n": "Cairo",
+  "ll": [
+   30.06,
+   31.25
+  ],
+  "sky": "#041a4d",
+  "bottom": 90
+ },
+ {
+  "id": "caracas",
+  "n": "Caracas",
+  "ll": [
+   10.49,
+   -66.88
+  ],
+  "sky": "#0a2156",
+  "bottom": 90
+ },
+ {
+  "id": "madrid",
+  "n": "Madrid",
+  "ll": [
+   40.42,
+   -3.7
+  ],
+  "sky": "#091f58",
+  "bottom": 90
  }
 ]
