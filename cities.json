@@ -80,16 +80,6 @@
   "bottom": 90
  },
  {
-  "id": "rio_de_janeiro",
-  "n": "Rio De Janeiro",
-  "ll": [
-   -22.91,
-   -43.18
-  ],
-  "sky": "#011e60",
-  "bottom": 90
- },
- {
   "id": "buenos_aires",
   "n": "Buenos Aires",
   "ll": [
@@ -167,6 +157,16 @@
    -3.7
   ],
   "sky": "#091f58",
+  "bottom": 90
+ },
+ {
+  "id": "rio_de_janeiro",
+  "n": "Rio De Janeiro",
+  "ll": [
+   -22.91,
+   -43.18
+  ],
+  "sky": "#0a2461",
   "bottom": 90
  }
 ]
