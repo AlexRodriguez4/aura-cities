@@ -78,5 +78,15 @@
   ],
   "sky": "#112e73",
   "bottom": 90
+ },
+ {
+  "id": "rio_de_janeiro",
+  "n": "Rio De Janeiro",
+  "ll": [
+   -22.91,
+   -43.18
+  ],
+  "sky": "#011e60",
+  "bottom": 90
  }
 ]
