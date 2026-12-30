@@ -268,5 +268,175 @@
   ],
   "sky": "#02164b",
   "bottom": 90
+ },
+ {
+  "id": "baku",
+  "n": "Baku",
+  "ll": [
+   40.38,
+   49.89
+  ],
+  "sky": "#01154a",
+  "bottom": 90
+ },
+ {
+  "id": "bucharest",
+  "n": "Bucharest",
+  "ll": [
+   44.43,
+   26.11
+  ],
+  "sky": "#001747",
+  "bottom": 90
+ },
+ {
+  "id": "budapest",
+  "n": "Budapest",
+  "ll": [
+   47.5,
+   19.04
+  ],
+  "sky": "#00184f",
+  "bottom": 90
+ },
+ {
+  "id": "chișinău",
+  "n": "Chișinău",
+  "ll": [
+   47.01,
+   28.86
+  ],
+  "sky": "#011650",
+  "bottom": 90
+ },
+ {
+  "id": "dublin",
+  "n": "Dublin",
+  "ll": [
+   53.33,
+   -6.25
+  ],
+  "sky": "#01164d",
+  "bottom": 90
+ },
+ {
+  "id": "ljubljana",
+  "n": "Ljubljana",
+  "ll": [
+   46.05,
+   14.51
+  ],
+  "sky": "#001548",
+  "bottom": 90
+ },
+ {
+  "id": "minsk",
+  "n": "Minsk",
+  "ll": [
+   53.9,
+   27.57
+  ],
+  "sky": "#011344",
+  "bottom": 90
+ },
+ {
+  "id": "moscow",
+  "n": "Moscow",
+  "ll": [
+   55.75,
+   37.62
+  ],
+  "sky": "#01164a",
+  "bottom": 90
+ },
+ {
+  "id": "prague",
+  "n": "Prague",
+  "ll": [
+   50.09,
+   14.42
+  ],
+  "sky": "#041a4d",
+  "bottom": 90
+ },
+ {
+  "id": "reykjavik",
+  "n": "Reykjavik",
+  "ll": [
+   64.14,
+   -21.9
+  ],
+  "sky": "#01184f",
+  "bottom": 90
+ },
+ {
+  "id": "riga",
+  "n": "Riga",
+  "ll": [
+   56.95,
+   24.11
+  ],
+  "sky": "#00174b",
+  "bottom": 90
+ },
+ {
+  "id": "skopje",
+  "n": "Skopje",
+  "ll": [
+   42.0,
+   21.43
+  ],
+  "sky": "#001449",
+  "bottom": 90
+ },
+ {
+  "id": "tallinn",
+  "n": "Tallinn",
+  "ll": [
+   59.44,
+   24.75
+  ],
+  "sky": "#041a50",
+  "bottom": 90
+ },
+ {
+  "id": "tbilisi",
+  "n": "Tbilisi",
+  "ll": [
+   41.69,
+   44.83
+  ],
+  "sky": "#011346",
+  "bottom": 90
+ },
+ {
+  "id": "tirana",
+  "n": "Tirana",
+  "ll": [
+   41.33,
+   19.82
+  ],
+  "sky": "#00174d",
+  "bottom": 90
+ },
+ {
+  "id": "warsaw",
+  "n": "Warsaw",
+  "ll": [
+   52.23,
+   21.01
+  ],
+  "sky": "#03184b",
+  "bottom": 90
+ },
+ {
+  "id": "yerevan",
+  "n": "Yerevan",
+  "ll": [
+   40.18,
+   44.51
+  ],
+  "sky": "#011449",
+  "bottom": 90
  }
 ]
