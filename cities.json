@@ -168,5 +168,105 @@
   ],
   "sky": "#0a2461",
   "bottom": 90
+ },
+ {
+  "id": "athens",
+  "n": "Athens",
+  "ll": [
+   37.98,
+   23.73
+  ],
+  "sky": "#071d5c",
+  "bottom": 90
+ },
+ {
+  "id": "belgrade",
+  "n": "Belgrade",
+  "ll": [
+   44.8,
+   20.47
+  ],
+  "sky": "#061b54",
+  "bottom": 90
+ },
+ {
+  "id": "istanbul",
+  "n": "Istanbul",
+  "ll": [
+   41.01,
+   28.95
+  ],
+  "sky": "#051a59",
+  "bottom": 90
+ },
+ {
+  "id": "la_paz",
+  "n": "La Paz",
+  "ll": [
+   24.14,
+   -110.31
+  ],
+  "sky": "#061d56",
+  "bottom": 90
+ },
+ {
+  "id": "lima",
+  "n": "Lima",
+  "ll": [
+   -12.04,
+   -77.03
+  ],
+  "sky": "#061c56",
+  "bottom": 90
+ },
+ {
+  "id": "lisbon",
+  "n": "Lisbon",
+  "ll": [
+   38.73,
+   -9.15
+  ],
+  "sky": "#011552",
+  "bottom": 90
+ },
+ {
+  "id": "new_orleans",
+  "n": "New Orleans",
+  "ll": [
+   29.95,
+   -90.08
+  ],
+  "sky": "#09205c",
+  "bottom": 90
+ },
+ {
+  "id": "oslo",
+  "n": "Oslo",
+  "ll": [
+   59.91,
+   10.75
+  ],
+  "sky": "#04184f",
+  "bottom": 90
+ },
+ {
+  "id": "rome",
+  "n": "Rome",
+  "ll": [
+   41.89,
+   12.51
+  ],
+  "sky": "#011554",
+  "bottom": 90
+ },
+ {
+  "id": "stockholm",
+  "n": "Stockholm",
+  "ll": [
+   59.33,
+   18.07
+  ],
+  "sky": "#02164b",
+  "bottom": 90
  }
 ]
