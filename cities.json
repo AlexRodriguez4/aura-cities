@@ -438,5 +438,25 @@
   ],
   "sky": "#011449",
   "bottom": 90
+ },
+ {
+  "id": "copenhagen",
+  "n": "Copenhagen",
+  "ll": [
+   55.68,
+   12.57
+  ],
+  "sky": "#011848",
+  "bottom": 90
+ },
+ {
+  "id": "helsinki",
+  "n": "Helsinki",
+  "ll": [
+   60.17,
+   24.94
+  ],
+  "sky": "#001645",
+  "bottom": 90
  }
 ]
