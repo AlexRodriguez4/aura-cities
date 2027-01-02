@@ -558,5 +558,115 @@
   ],
   "sky": "#00164d",
   "bottom": 90
+ },
+ {
+  "id": "auckland",
+  "n": "Auckland",
+  "ll": [
+   -36.85,
+   174.76
+  ],
+  "sky": "#011443",
+  "bottom": 90
+ },
+ {
+  "id": "berlin",
+  "n": "Berlin",
+  "ll": [
+   52.52,
+   13.41
+  ],
+  "sky": "#00164a",
+  "bottom": 90
+ },
+ {
+  "id": "bratislava",
+  "n": "Bratislava",
+  "ll": [
+   48.15,
+   17.11
+  ],
+  "sky": "#011447",
+  "bottom": 90
+ },
+ {
+  "id": "kyiv",
+  "n": "Kyiv",
+  "ll": [
+   50.45,
+   30.52
+  ],
+  "sky": "#011447",
+  "bottom": 90
+ },
+ {
+  "id": "london",
+  "n": "London",
+  "ll": [
+   51.51,
+   -0.13
+  ],
+  "sky": "#011548",
+  "bottom": 90
+ },
+ {
+  "id": "podgorica",
+  "n": "Podgorica",
+  "ll": [
+   42.44,
+   19.26
+  ],
+  "sky": "#001644",
+  "bottom": 90
+ },
+ {
+  "id": "pristina",
+  "n": "Pristina",
+  "ll": [
+   42.67,
+   21.17
+  ],
+  "sky": "#011754",
+  "bottom": 90
+ },
+ {
+  "id": "sarajevo",
+  "n": "Sarajevo",
+  "ll": [
+   43.85,
+   18.36
+  ],
+  "sky": "#01144e",
+  "bottom": 90
+ },
+ {
+  "id": "sydney",
+  "n": "Sydney",
+  "ll": [
+   -33.87,
+   151.21
+  ],
+  "sky": "#011446",
+  "bottom": 90
+ },
+ {
+  "id": "vienna",
+  "n": "Vienna",
+  "ll": [
+   48.21,
+   16.37
+  ],
+  "sky": "#001747",
+  "bottom": 90
+ },
+ {
+  "id": "zagreb",
+  "n": "Zagreb",
+  "ll": [
+   45.81,
+   15.98
+  ],
+  "sky": "#011451",
+  "bottom": 90
  }
 ]
