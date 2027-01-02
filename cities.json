@@ -570,36 +570,6 @@
   "bottom": 90
  },
  {
-  "id": "berlin",
-  "n": "Berlin",
-  "ll": [
-   52.52,
-   13.41
-  ],
-  "sky": "#00164a",
-  "bottom": 90
- },
- {
-  "id": "bratislava",
-  "n": "Bratislava",
-  "ll": [
-   48.15,
-   17.11
-  ],
-  "sky": "#011447",
-  "bottom": 90
- },
- {
-  "id": "kyiv",
-  "n": "Kyiv",
-  "ll": [
-   50.45,
-   30.52
-  ],
-  "sky": "#011447",
-  "bottom": 90
- },
- {
   "id": "london",
   "n": "London",
   "ll": [
@@ -630,16 +600,6 @@
   "bottom": 90
  },
  {
-  "id": "sarajevo",
-  "n": "Sarajevo",
-  "ll": [
-   43.85,
-   18.36
-  ],
-  "sky": "#01144e",
-  "bottom": 90
- },
- {
   "id": "sydney",
   "n": "Sydney",
   "ll": [
@@ -647,6 +607,46 @@
    151.21
   ],
   "sky": "#011446",
+  "bottom": 90
+ },
+ {
+  "id": "berlin",
+  "n": "Berlin",
+  "ll": [
+   52.52,
+   13.41
+  ],
+  "sky": "#00164a",
+  "bottom": 90
+ },
+ {
+  "id": "bratislava",
+  "n": "Bratislava",
+  "ll": [
+   48.15,
+   17.11
+  ],
+  "sky": "#011447",
+  "bottom": 90
+ },
+ {
+  "id": "kyiv",
+  "n": "Kyiv",
+  "ll": [
+   50.45,
+   30.52
+  ],
+  "sky": "#011447",
+  "bottom": 90
+ },
+ {
+  "id": "sarajevo",
+  "n": "Sarajevo",
+  "ll": [
+   43.85,
+   18.36
+  ],
+  "sky": "#01144e",
   "bottom": 90
  },
  {
