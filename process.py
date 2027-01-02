@@ -61,12 +61,17 @@ for city in sorted(names):
     if h and tall(h) and (not v or not tall(v)):v,h=h,v
     if not v:print(city,': need a vertical picture');continue
     name=city.replace('_',' ').title()
-    g=json.load(urllib.request.urlopen('https://geocoding-api.open-meteo.com/v1/search?count=1&name='+urllib.parse.quote(name))).get('results')
-    if not g:print(city,': city not found, check the spelling');continue
+    old=[x for x in L if x['id']==city]
+    if old:g=[{'latitude':old[0]['ll'][0],'longitude':old[0]['ll'][1]}]
+    else:
+        g=None
+        for attempt in range(3):
+            try:g=json.load(urllib.request.urlopen('https://geocoding-api.open-meteo.com/v1/search?count=1&name='+urllib.parse.quote(name),timeout=20)).get('results');break
+            except Exception as ex:print(city,': search failed,',ex)
+    if not g:print(city,': city not found or no answer, left for next run');continue
     sky=layers(cv2.imread(v),city+'_')
     if h:widgets(cv2.imread(h),city+'_')
     else:widgets_v(cv2.imread(v),city+'_')
-    old=[x for x in L if x['id']==city]
     L=[x for x in L if x['id']!=city]+[dict(id=city,n=old[0]['n'] if old else name,ll=[round(g[0]['latitude'],2),round(g[0]['longitude'],2)],sky=sky,bottom=90)]
     os.makedirs('sources',exist_ok=True)
     for f,kind in((v,'v'),(h,'h')):
