@@ -458,5 +458,105 @@
   ],
   "sky": "#001645",
   "bottom": 90
+ },
+ {
+  "id": "asunción",
+  "n": "Asunción",
+  "ll": [
+   -25.29,
+   -57.65
+  ],
+  "sky": "#01144d",
+  "bottom": 90
+ },
+ {
+  "id": "casablanca",
+  "n": "Casablanca",
+  "ll": [
+   33.59,
+   -7.61
+  ],
+  "sky": "#00144d",
+  "bottom": 90
+ },
+ {
+  "id": "havana",
+  "n": "Havana",
+  "ll": [
+   23.13,
+   -82.38
+  ],
+  "sky": "#001749",
+  "bottom": 90
+ },
+ {
+  "id": "montevideo",
+  "n": "Montevideo",
+  "ll": [
+   -34.9,
+   -56.19
+  ],
+  "sky": "#00144c",
+  "bottom": 90
+ },
+ {
+  "id": "quito",
+  "n": "Quito",
+  "ll": [
+   -0.23,
+   -78.52
+  ],
+  "sky": "#001448",
+  "bottom": 90
+ },
+ {
+  "id": "santo_domingo",
+  "n": "Santo Domingo",
+  "ll": [
+   18.47,
+   -69.89
+  ],
+  "sky": "#001647",
+  "bottom": 90
+ },
+ {
+  "id": "sofia",
+  "n": "Sofia",
+  "ll": [
+   42.7,
+   23.32
+  ],
+  "sky": "#01154b",
+  "bottom": 90
+ },
+ {
+  "id": "são_paulo",
+  "n": "São Paulo",
+  "ll": [
+   -23.55,
+   -46.64
+  ],
+  "sky": "#001448",
+  "bottom": 90
+ },
+ {
+  "id": "toronto",
+  "n": "Toronto",
+  "ll": [
+   43.65,
+   -79.38
+  ],
+  "sky": "#00184d",
+  "bottom": 90
+ },
+ {
+  "id": "vancouver",
+  "n": "Vancouver",
+  "ll": [
+   49.25,
+   -123.12
+  ],
+  "sky": "#00164d",
+  "bottom": 90
  }
 ]
